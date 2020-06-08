@@ -1,10 +1,10 @@
 | Name            | Definition                                        |
 |-----------------|---------------------------------------------------|
-| **Inspection**  | Check provided by Stan                            |
+| **Inspection**  | Analysis check provided by Stan                   |
 | **Observation** | Vulnerability found in the target project by Stan |
-| **Category**    | Type of the inspection                            |
+| **Category**    | Tag of the inspection type (e.g. list, partial)   |
 | **Severity**    | Severity of the inspection (e.g. bug, warning)    |
 | **Check**       | Rule to _ignore_ or _include_ inspection(s)       |
-| **CheckType**   | **Ignore** or **Include**                         |
-| **CheckFilter** | What to _ignore/include_: id, category, etc.      |
-| **CheckScope**  | Where to _ignore/include_: file, directory, etc.  |
+| **CheckType**   | **Exclude** or **Include**                        |
+| **CheckFilter** | What to _exclude/include_: id, category, etc.     |
+| **Scope**       | Where to _exclude/include_: file, directory, etc. |
