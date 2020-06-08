@@ -1,6 +1,6 @@
 Instructions and hints on developing Stan. Also contains helpful commands during the project development and testing.
 
-### Generate HTML report for testing
+### Generate test HTML report
 
 ```shell
 $ ./report
