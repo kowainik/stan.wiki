@@ -1,5 +1,8 @@
 List of feature requests to GHC to make Stan handle more cases:
 
+* HIE backwards compatibility
+    + Corresponding Stan issue (where this is needed): [#178](https://github.com/kowainik/stan/issues/178)
+    + GHC issue: [#18329](https://gitlab.haskell.org/ghc/ghc/issues/18329)
 * Track difference between `let ... in` and `where`
     + Corresponding Stan issue (where this is needed): [#175](https://github.com/kowainik/stan/issues/175)
     + GHC issue:
