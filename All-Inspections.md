@@ -238,13 +238,11 @@ This document contains information about all inspections used in Stan to find ob
 |--|--|
 | ID          | STAN-0013 |
 | Name        | Partial: base/maximum |
-| Description | Usage of partial function 'maximum' for lists |
+| Description | Usage of partial function 'maximum' for  |
 | Severity    | Warning |
-| Category    | #Partial #List |
+| Category    | #Partial |
 
 #### Possible solutions for STAN-0013
-  - Replace list with 'NonEmpty' from 'Data.List.NonEmpty'
-  - Use explicit pattern-matching over lists
 
 ## STAN-0014
 
@@ -254,13 +252,11 @@ This document contains information about all inspections used in Stan to find ob
 |--|--|
 | ID          | STAN-0014 |
 | Name        | Partial: base/minimum |
-| Description | Usage of partial function 'minimum' for lists |
+| Description | Usage of partial function 'minimum' for  |
 | Severity    | Warning |
-| Category    | #Partial #List |
+| Category    | #Partial |
 
 #### Possible solutions for STAN-0014
-  - Replace list with 'NonEmpty' from 'Data.List.NonEmpty'
-  - Use explicit pattern-matching over lists
 
 ## STAN-0015
 
@@ -270,13 +266,11 @@ This document contains information about all inspections used in Stan to find ob
 |--|--|
 | ID          | STAN-0015 |
 | Name        | Partial: base/maximumBy |
-| Description | Usage of partial function 'maximumBy' for lists |
+| Description | Usage of partial function 'maximumBy' for  |
 | Severity    | Warning |
-| Category    | #Partial #List |
+| Category    | #Partial |
 
 #### Possible solutions for STAN-0015
-  - Replace list with 'NonEmpty' from 'Data.List.NonEmpty'
-  - Use explicit pattern-matching over lists
 
 ## STAN-0016
 
@@ -286,13 +280,11 @@ This document contains information about all inspections used in Stan to find ob
 |--|--|
 | ID          | STAN-0016 |
 | Name        | Partial: base/minimumBy |
-| Description | Usage of partial function 'minimumBy' for lists |
+| Description | Usage of partial function 'minimumBy' for  |
 | Severity    | Warning |
-| Category    | #Partial #List |
+| Category    | #Partial |
 
 #### Possible solutions for STAN-0016
-  - Replace list with 'NonEmpty' from 'Data.List.NonEmpty'
-  - Use explicit pattern-matching over lists
 
 ## STAN-0017
 
@@ -302,13 +294,11 @@ This document contains information about all inspections used in Stan to find ob
 |--|--|
 | ID          | STAN-0017 |
 | Name        | Partial: base/foldl1 |
-| Description | Usage of partial function 'foldl1' for lists |
+| Description | Usage of partial function 'foldl1' for  |
 | Severity    | Warning |
-| Category    | #Partial #List |
+| Category    | #Partial |
 
 #### Possible solutions for STAN-0017
-  - Replace list with 'NonEmpty' from 'Data.List.NonEmpty'
-  - Use explicit pattern-matching over lists
 
 ## STAN-0018
 
@@ -334,13 +324,11 @@ This document contains information about all inspections used in Stan to find ob
 |--|--|
 | ID          | STAN-0019 |
 | Name        | Partial: base/foldr1 |
-| Description | Usage of partial function 'foldr1' for lists |
+| Description | Usage of partial function 'foldr1' for  |
 | Severity    | Warning |
-| Category    | #Partial #List |
+| Category    | #Partial |
 
 #### Possible solutions for STAN-0019
-  - Replace list with 'NonEmpty' from 'Data.List.NonEmpty'
-  - Use explicit pattern-matching over lists
 
 ## STAN-0020
 
