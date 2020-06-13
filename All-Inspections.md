@@ -197,6 +197,7 @@ This document contains information about all inspections used in Stan to find ob
 
 #### Possible solutions for STAN-0010
   - Use '(+ 1)' for integral types (but be aware of arithmetic overflow)
+  - {Extra dependency} Use 'next' from 'Relude.Extra.Enum' in 'relude'
 
 ## STAN-0011
 
@@ -212,6 +213,7 @@ This document contains information about all inspections used in Stan to find ob
 
 #### Possible solutions for STAN-0011
   - Use '(- 1)' for integral types (but be aware of arithmetic overflow)
+  - {Extra dependency} Use 'prev' from 'Relude.Extra.Enum' in 'relude'
 
 ## STAN-0012
 
@@ -226,6 +228,7 @@ This document contains information about all inspections used in Stan to find ob
 | Category    | #Partial |
 
 #### Possible solutions for STAN-0012
+  - {Extra dependency} Use 'safeToEnum' from 'Relude.Extra.Enum' in 'relude'
 
 ## STAN-0013
 
@@ -235,11 +238,13 @@ This document contains information about all inspections used in Stan to find ob
 |--|--|
 | ID          | STAN-0013 |
 | Name        | Partial: base/maximum |
-| Description | Usage of partial function 'maximum' for  |
+| Description | Usage of partial function 'maximum' for lists |
 | Severity    | Warning |
-| Category    | #Partial |
+| Category    | #Partial #List |
 
 #### Possible solutions for STAN-0013
+  - Replace list with 'NonEmpty' from 'Data.List.NonEmpty'
+  - Use explicit pattern-matching over lists
 
 ## STAN-0014
 
@@ -249,11 +254,13 @@ This document contains information about all inspections used in Stan to find ob
 |--|--|
 | ID          | STAN-0014 |
 | Name        | Partial: base/minimum |
-| Description | Usage of partial function 'minimum' for  |
+| Description | Usage of partial function 'minimum' for lists |
 | Severity    | Warning |
-| Category    | #Partial |
+| Category    | #Partial #List |
 
 #### Possible solutions for STAN-0014
+  - Replace list with 'NonEmpty' from 'Data.List.NonEmpty'
+  - Use explicit pattern-matching over lists
 
 ## STAN-0015
 
@@ -263,11 +270,13 @@ This document contains information about all inspections used in Stan to find ob
 |--|--|
 | ID          | STAN-0015 |
 | Name        | Partial: base/maximumBy |
-| Description | Usage of partial function 'maximumBy' for  |
+| Description | Usage of partial function 'maximumBy' for lists |
 | Severity    | Warning |
-| Category    | #Partial |
+| Category    | #Partial #List |
 
 #### Possible solutions for STAN-0015
+  - Replace list with 'NonEmpty' from 'Data.List.NonEmpty'
+  - Use explicit pattern-matching over lists
 
 ## STAN-0016
 
@@ -277,11 +286,13 @@ This document contains information about all inspections used in Stan to find ob
 |--|--|
 | ID          | STAN-0016 |
 | Name        | Partial: base/minimumBy |
-| Description | Usage of partial function 'minimumBy' for  |
+| Description | Usage of partial function 'minimumBy' for lists |
 | Severity    | Warning |
-| Category    | #Partial |
+| Category    | #Partial #List |
 
 #### Possible solutions for STAN-0016
+  - Replace list with 'NonEmpty' from 'Data.List.NonEmpty'
+  - Use explicit pattern-matching over lists
 
 ## STAN-0017
 
@@ -291,11 +302,13 @@ This document contains information about all inspections used in Stan to find ob
 |--|--|
 | ID          | STAN-0017 |
 | Name        | Partial: base/foldl1 |
-| Description | Usage of partial function 'foldl1' for  |
+| Description | Usage of partial function 'foldl1' for lists |
 | Severity    | Warning |
-| Category    | #Partial |
+| Category    | #Partial #List |
 
 #### Possible solutions for STAN-0017
+  - Replace list with 'NonEmpty' from 'Data.List.NonEmpty'
+  - Use explicit pattern-matching over lists
 
 ## STAN-0018
 
@@ -321,11 +334,13 @@ This document contains information about all inspections used in Stan to find ob
 |--|--|
 | ID          | STAN-0019 |
 | Name        | Partial: base/foldr1 |
-| Description | Usage of partial function 'foldr1' for  |
+| Description | Usage of partial function 'foldr1' for lists |
 | Severity    | Warning |
-| Category    | #Partial |
+| Category    | #Partial #List |
 
 #### Possible solutions for STAN-0019
+  - Replace list with 'NonEmpty' from 'Data.List.NonEmpty'
+  - Use explicit pattern-matching over lists
 
 ## STAN-0020
 
@@ -368,6 +383,8 @@ This document contains information about all inspections used in Stan to find ob
 | Category    | #Infinite #List |
 
 #### Possible solutions for STAN-0101
+  - Don't use 'reverse' if you expect your function to work with infinite lists
+  - {Extra dependency} Use the 'slist' library for fast and safe functions on infinite lists
 
 ## STAN-0102
 
@@ -382,6 +399,8 @@ This document contains information about all inspections used in Stan to find ob
 | Category    | #Infinite #List |
 
 #### Possible solutions for STAN-0102
+  - Don't use 'isSuffixOf' if you expect your function to work with infinite lists
+  - {Extra dependency} Use the 'slist' library for fast and safe functions on infinite lists
 
 ## STAN-0103
 
@@ -396,6 +415,8 @@ This document contains information about all inspections used in Stan to find ob
 | Category    | #Infinite #List |
 
 #### Possible solutions for STAN-0103
+  - Don't use 'length' if you expect your function to work with infinite lists
+  - {Extra dependency} Use the 'slist' library for fast and safe functions on infinite lists
 
 ## STAN-0104
 
@@ -410,6 +431,8 @@ This document contains information about all inspections used in Stan to find ob
 | Category    | #Infinite #List |
 
 #### Possible solutions for STAN-0104
+  - Don't use 'genericLength' if you expect your function to work with infinite lists
+  - {Extra dependency} Use the 'slist' library for fast and safe functions on infinite lists
 
 ## STAN-0105
 
@@ -424,6 +447,8 @@ This document contains information about all inspections used in Stan to find ob
 | Category    | #Infinite #List |
 
 #### Possible solutions for STAN-0105
+  - Don't use 'sum' if you expect your function to work with infinite lists
+  - {Extra dependency} Use the 'slist' library for fast and safe functions on infinite lists
 
 ## STAN-0106
 
@@ -438,6 +463,8 @@ This document contains information about all inspections used in Stan to find ob
 | Category    | #Infinite #List |
 
 #### Possible solutions for STAN-0106
+  - Don't use 'product' if you expect your function to work with infinite lists
+  - {Extra dependency} Use the 'slist' library for fast and safe functions on infinite lists
 
 ## STAN-0201
 
@@ -485,7 +512,8 @@ This document contains information about all inspections used in Stan to find ob
 
 #### Possible solutions for STAN-0203
   - Convert to 'Text' and use 'encodeUtf8' from 'Data.Text.Encoding'
-  - Use packages that provide UTF-8 encoding functions: 'utf8-string', 'relude'
+  - {Extra dependency} Use 'encodeUtf8' from 'relude'
+  - {Extra dependency} Use the 'utf8-string' package
 
 ## STAN-0204
 
@@ -500,7 +528,7 @@ This document contains information about all inspections used in Stan to find ob
 | Category    | #AntiPattern |
 
 #### Possible solutions for STAN-0204
-  - Switch to 'Map' from 'containers' if this data type works for you
+  - {Extra dependency} Switch to 'Map' from 'containers'
 
 ## STAN-0205
 
@@ -515,7 +543,7 @@ This document contains information about all inspections used in Stan to find ob
 | Category    | #AntiPattern |
 
 #### Possible solutions for STAN-0205
-  - Switch to 'Set' from 'containers' if this data type works for you
+  - {Extra dependency} Switch to 'Set' from 'containers'
 
 ## STAN-0206
 
@@ -561,7 +589,7 @@ This document contains information about all inspections used in Stan to find ob
 | Category    | #AntiPattern |
 
 #### Possible solutions for STAN-0208
-  - Switch to 'ByteString' from 'bytesting' if this data type works for you
+  - {Extra dependency} Switch to 'ByteString' from 'bytesting'
 
 ## STAN-0209
 
@@ -576,7 +604,10 @@ This document contains information about all inspections used in Stan to find ob
 | Category    | #AntiPattern |
 
 #### Possible solutions for STAN-0209
-  - Switch list to 'Set' from 'containers' if this data type works for you
+  - {Extra dependency} Switch list to 'Set' from 'containers'
+  - {Extra dependency} Use 'ordNub/hashNub/sortNub/unstableNub' from 'relude'
+  - {Extra dependency} Use 'nubOrd' from 'containers'
+  - {Extra dependency} Use 'nubOrd' from 'extra'
 
 ## STAN-0210
 
@@ -591,7 +622,7 @@ This document contains information about all inspections used in Stan to find ob
 | Category    | #AntiPattern |
 
 #### Possible solutions for STAN-0210
-  - Use 'loop' library for fast monadic looping
+  - {Extra dependency} Use 'loop' library for fast monadic looping
 
 ## STAN-0211
 
@@ -606,7 +637,7 @@ This document contains information about all inspections used in Stan to find ob
 | Category    | #AntiPattern |
 
 #### Possible solutions for STAN-0211
-  - Use type-safe library for URLs
+  - {Extra dependency} Use type-safe library for URLs
   - Concatenate URLs with slashes '/'
 
 ## STAN-0212
