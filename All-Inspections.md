@@ -41,6 +41,9 @@ This document contains information about all inspections used in Stan to find ob
  * [STAN-0210](#STAN-0210)
  * [STAN-0211](#STAN-0211)
  * [STAN-0212](#STAN-0212)
+ * [STAN-0213](#STAN-0213)
+ * [STAN-0214](#STAN-0214)
+ * [STAN-0215](#STAN-0215)
  * [STAN-0301](#STAN-0301)
  * [STAN-0302](#STAN-0302)
 
@@ -644,6 +647,52 @@ This document contains information about all inspections used in Stan to find ob
   - Remove 'undefined' or at least replace with 'error' to give better error messages
   - Replace 'unsafeCoerce' with 'coerce'
   - Rewrite the code to avoid using 'unsafePerformIO' and other unsafe IO functions
+
+## STAN-0213
+
+[[Back to the Table of all Inspections] ↑](#table-of-all-inspections)
+
+| Property | Value |
+|--|--|
+| ID          | STAN-0213 |
+| Name        | Anti-pattern: Pattern matching on '_' |
+| Description | Pattern matching on '_' for sum types can create maintainability issues |
+| Severity    | Warning |
+| Category    | #AntiPattern |
+
+#### Possible solutions for STAN-0213
+  - Pattern match on each constructor explicitly
+  - Add meaningful names to holes, e.g. '_anyOtherFailure'
+
+## STAN-0214
+
+[[Back to the Table of all Inspections] ↑](#table-of-all-inspections)
+
+| Property | Value |
+|--|--|
+| ID          | STAN-0214 |
+| Name        | Anti-pattern: use 'compare' |
+| Description | Usage of multiple comparison operators instead of single 'compare' |
+| Severity    | Performance |
+| Category    | #AntiPattern |
+
+#### Possible solutions for STAN-0214
+  - Rewrite code to use single 'compare' instead of many comparison operators
+
+## STAN-0215
+
+[[Back to the Table of all Inspections] ↑](#table-of-all-inspections)
+
+| Property | Value |
+|--|--|
+| ID          | STAN-0215 |
+| Name        | Anti-pattern: Slashes in paths |
+| Description | Usage of '/' or '\' in paths results in the errors on different operation systems |
+| Severity    | Error |
+| Category    | #AntiPattern |
+
+#### Possible solutions for STAN-0215
+  - {Extra dependency} Use '</>' operator from 'filepath'
 
 ## STAN-0301
 
