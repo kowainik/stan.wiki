@@ -9,3 +9,6 @@ List of feature requests to GHC to make Stan handle more cases:
 * Track difference between `data` and `newtype`
     + Corresponding Stan issue (where this is needed): [#171](https://github.com/kowainik/stan/issues/171)
     + GHC issue:
+* Improve GHC version
+    + Corresponding Stan issue (where this is needed): [#329](https://github.com/kowainik/stan/issues/329)
+    + GHC issue: [#18403](https://gitlab.haskell.org/ghc/ghc/-/issues/18403)
