@@ -12,6 +12,6 @@ List of feature requests to GHC to make Stan handle more cases:
 * Improve GHC version
     + Corresponding Stan issue (where this is needed): [#329](https://github.com/kowainik/stan/issues/329)
     + GHC issue: [#18403](https://gitlab.haskell.org/ghc/ghc/-/issues/18403)
-* Keep track of TH splices
+* Keep track of specific functions producing TH splices
     + Corresponding Stan issue (where this is needed): [#356](https://github.com/kowainik/stan/issues/356)
     + GHC issue:
